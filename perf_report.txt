@@ -1,0 +1,12 @@
+Performance Report
+=========================
+Morgan: avg=94.0 best=96.0 worst=91.0
+Jordan: avg=87.8 best=91.0 worst=84.0
+Riley: avg=76.2 best=80.0 worst=72.0
+Casey: avg=63.8 best=70.0 worst=58.0
+Taylor: avg=56.2 best=60.0 worst=52.0
+
+Team Average:   75.6
+Top Performer:  Morgan (94.0)
+Needs Support:  Taylor (56.2)
+On Target (75.0+):   3/5

@@ -1,0 +1,10 @@
+Performance Report
+=========================
+Alex: avg=91.0 best=94.0 worst=88.0
+Drew: avg=78.3 best=82.0 worst=75.0
+Sam: avg=67.7 best=70.0 worst=65.0
+
+Team Average:   79.0
+Top Performer:  Alex (91.0)
+Needs Support:  Sam (67.7)
+On Target (80.0+):   1/3
